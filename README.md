@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hi, I'm Leandro Tavares 👋
 
-<!--
-**leandro-tavares/leandro-tavares** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Co-founder & CTO at **Work Doc**, where I architect and build document management platforms, cloud infrastructure, and AI-powered OCR/metadata extraction pipelines.
 
-Here are some ideas to get you started:
+- 🎓 MBA in Software Architecture (Full Cycle), Postgrad in Cloud Computing (Senac), B.Tech in Data Processing (FATEC)
+- 🧠 Focused on Clean Architecture, TDD, AI-assisted development workflows, and pragmatic/cost-effective cloud & local-LLM architectures
+- 🖨️ Outside of code: 3D printing (functional & multi-color) and international travel
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Tech Stack
+- **Languages & Runtimes:** TypeScript, JavaScript, Bun, Node.js, .NET
+- **Frontend:** React, Vite, Tailwind CSS
+- **Databases:** Microsoft SQL Server, PostgreSQL
+- **Cloud & Infra:** AWS (EC2, S3, Bedrock, CloudFront, Cognito, Route53, SES, VPC, GuardDuty), Cloudflare, Wasabi S3, Docker
+- **Testing & Automation:** Jest, Vitest, Playwright
+- **AI:** Amazon Bedrock (Ministral), Local LLMs (LM Studio, Gemma, Ministral)
